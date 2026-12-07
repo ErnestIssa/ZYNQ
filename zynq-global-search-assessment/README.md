@@ -7,6 +7,11 @@ Command-line search prototype over `02_Dataset.json`, written in TypeScript and 
 - `npm install` (dev dependencies only: tsx, typescript, @types/node)
 
 ## Run
+
+git clone https://github.com/ErnestIssa/zynq-global-search-assessment.git
+cd zynq-global-search-assessment
+npm install
+
 ```bash
 npm start
 ```

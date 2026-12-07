@@ -33,3 +33,24 @@ The local type `Record` shadows TypeScript's built-in `Record`, and IDs are sort
 
 ## Not finished
 See "Limitations and possible improvements" in README.md.
+
+
+## Architecture and technical reasoning
+
+**Shape.** One module, `search.ts`: a pure `search(query)` function plus a thin CLI wrapper that only starts when the file is run directly. Tests import `search()` without side effects, and matching logic is kept apart from input/output. The catalogue is loaded once at start-up into an array and a `Map` by ID, so a session of many queries never re-reads the JSON and related-ID lookups are O(1).
+
+**Pipeline.** Normalise (NFC, lowercase, trim, collapse spaces), then exact English name, then exact Swedish name or alias, then edit distance 1, then append related IDs of the primary results. The fuzzy tier runs only if the two exact tiers are empty and the query has 5+ characters. That gate is checked before any distance is computed, so exact hits cost no fuzzy work. Every tier is sorted by ID and each record appears once, so output is fully deterministic and the tests can assert exact order.
+
+**Decisions**
+- **No search library.** The rules are exact: exact beats alias beats fuzzy, fuzzy only as a fallback, ID tie-break. Libraries like Fuse.js produce relevance scores, which would blur those rules. About 170 lines of hand-written code have zero runtime dependencies and are easy to verify.
+- **Related IDs** come from primary results only (non-recursive by construction), go through a `Set` for de-duplication, exclude the primaries, and are filtered against the catalogue. "Every returned ID exists" therefore holds even if the data changes. The current dataset has no dangling IDs.
+- **Levenshtein** is a single-row dynamic programme: O(m·n) time, O(n) space. That is fine for short names and only runs as a fallback.
+- **Tests run against the real dataset**, because the data file is the contract.
+
+**Why TypeScript rather than Python**
+- **Stack fit.** The posting names TypeScript and Angular (and Python). The web and mobile work points at TypeScript, and the matching logic uses no Node APIs, so it could move into a Node service, an Angular or Next.js client or a mobile app. Only the file loader and the CLI wrapper are Node-specific.
+- **Typed data.** The task is fixed-shape records and a fixed result type. With `npx tsc --noEmit`, a misspelled field or a wrong return shape is caught before running. (`tsx` itself does not type-check.)
+- **Low friction.** `tsx` runs `.ts` directly and Node's built-in `node:test` replaces Jest. The dev dependencies are `tsx`, `typescript` and `@types/node`, and there are no runtime dependencies.
+- **Honest trade-off.** Python would also have fit a task this small. `unicodedata`, `difflib` and `unittest` are in its standard library, setup is lighter, and `str.casefold()` is more thorough than JavaScript's `toLowerCase()`. I chose TypeScript for stack fit and reuse, not because Python couldn't do it. Go or Rust would add build and setup cost with no benefit at this scale.
+
+**Limits and scale path.** The exact tiers re-normalise every name on each query. That is a linear scan, negligible at 200 records and not benchmarked. For a larger catalogue I would precompute a normalised `Map` for O(1) exact lookups, and replace full Levenshtein with a linear one-edit check or a deletion-neighbourhood index (SymSpell style). Levenshtein works on UTF-16 code units, which is fine for Swedish letters after NFC but would count an emoji as two characters. Semantic search (embeddings plus a vector index) would be a separate layer on top.
