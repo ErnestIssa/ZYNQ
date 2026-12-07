@@ -1,0 +1,26 @@
+{
+  "name": "zynq",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "tsx search.ts",
+    "test": "tsx --test search.test.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ErnestIssa/ZYNQ.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ErnestIssa/ZYNQ/issues"
+  },
+  "homepage": "https://github.com/ErnestIssa/ZYNQ#readme",
+  "description": "",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
