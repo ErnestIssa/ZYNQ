@@ -1,0 +1,2768 @@
+{
+  "version": "recruitment-fixture-v1",
+  "notice": "Synthetic catalogue associations for software testing only; not clinical recommendations.",
+  "records": [
+    {
+      "id": "T001",
+      "category": "Treatment",
+      "name_en": "Microneedling",
+      "name_sv": "Mikronålning",
+      "aliases": [
+        "Collagen induction",
+        "SkinPen"
+      ],
+      "related_ids": [
+        "C001",
+        "C002",
+        "D001"
+      ]
+    },
+    {
+      "id": "T002",
+      "category": "Treatment",
+      "name_en": "Fractional resurfacing",
+      "name_sv": "Fraktionerad resurfacing",
+      "aliases": [
+        "Fractional skin renewal"
+      ],
+      "related_ids": [
+        "C001",
+        "D002"
+      ]
+    },
+    {
+      "id": "T003",
+      "category": "Treatment",
+      "name_en": "Skin texture consultation",
+      "name_sv": "Hudstrukturkonsultation",
+      "aliases": [
+        "Texture assessment"
+      ],
+      "related_ids": [
+        "C001",
+        "C002"
+      ]
+    },
+    {
+      "id": "P001",
+      "category": "Product",
+      "name_en": "Barrier serum",
+      "name_sv": "Barriärserum",
+      "aliases": [
+        "Barrier support serum"
+      ],
+      "related_ids": [
+        "C001"
+      ]
+    },
+    {
+      "id": "P002",
+      "category": "Product",
+      "name_en": "Repair cream",
+      "name_sv": "Reparationskräm",
+      "aliases": [
+        "Recovery cream"
+      ],
+      "related_ids": [
+        "C001",
+        "C002"
+      ]
+    },
+    {
+      "id": "P003",
+      "category": "Product",
+      "name_en": "Hydrating gel",
+      "name_sv": "Återfuktande gel",
+      "aliases": [
+        "Moisture gel"
+      ],
+      "related_ids": [
+        "C001"
+      ]
+    },
+    {
+      "id": "D001",
+      "category": "Device",
+      "name_en": "SkinPen",
+      "name_sv": "SkinPen",
+      "aliases": [
+        "Skin Pen"
+      ],
+      "related_ids": [
+        "C001",
+        "C002",
+        "T001"
+      ]
+    },
+    {
+      "id": "D002",
+      "category": "Device",
+      "name_en": "Dermapen",
+      "name_sv": "Dermapen",
+      "aliases": [
+        "Derma Pen"
+      ],
+      "related_ids": [
+        "C001",
+        "T002"
+      ]
+    },
+    {
+      "id": "C001",
+      "category": "Concern",
+      "name_en": "Acne Scars",
+      "name_sv": "Akneärr",
+      "aliases": [
+        "Acneärr"
+      ],
+      "related_ids": [
+        "T001",
+        "T002",
+        "T003",
+        "P001",
+        "P002",
+        "P003",
+        "D001",
+        "D002"
+      ]
+    },
+    {
+      "id": "C002",
+      "category": "Concern",
+      "name_en": "Uneven Texture",
+      "name_sv": "Ojämn hudstruktur",
+      "aliases": [
+        "Rough texture"
+      ],
+      "related_ids": [
+        "T001",
+        "T003",
+        "P002",
+        "D001"
+      ]
+    },
+    {
+      "id": "T004",
+      "category": "Treatment",
+      "name_en": "Chemical Peel",
+      "name_sv": "Kemisk peeling",
+      "aliases": [
+        "Chemical exfoliation"
+      ],
+      "related_ids": [
+        "C003",
+        "C004",
+        "D003"
+      ]
+    },
+    {
+      "id": "T005",
+      "category": "Treatment",
+      "name_en": "Brightening facial",
+      "name_sv": "Lysterbehandling",
+      "aliases": [
+        "Radiance facial"
+      ],
+      "related_ids": [
+        "C003",
+        "D004"
+      ]
+    },
+    {
+      "id": "T006",
+      "category": "Treatment",
+      "name_en": "Pigment consultation",
+      "name_sv": "Pigmentkonsultation",
+      "aliases": [
+        "Pigment assessment"
+      ],
+      "related_ids": [
+        "C003",
+        "C004"
+      ]
+    },
+    {
+      "id": "P004",
+      "category": "Product",
+      "name_en": "Vitamin C Serum",
+      "name_sv": "C-vitaminserum",
+      "aliases": [
+        "C-vitamin"
+      ],
+      "related_ids": [
+        "C003"
+      ]
+    },
+    {
+      "id": "P005",
+      "category": "Product",
+      "name_en": "Niacinamide serum",
+      "name_sv": "Niacinamidserum",
+      "aliases": [
+        "Vitamin B3 serum"
+      ],
+      "related_ids": [
+        "C003",
+        "C004"
+      ]
+    },
+    {
+      "id": "P006",
+      "category": "Product",
+      "name_en": "Pigment cream",
+      "name_sv": "Pigmentkräm",
+      "aliases": [
+        "Tone cream"
+      ],
+      "related_ids": [
+        "C003"
+      ]
+    },
+    {
+      "id": "D003",
+      "category": "Device",
+      "name_en": "LED panel",
+      "name_sv": "LED-panel",
+      "aliases": [
+        "Light panel"
+      ],
+      "related_ids": [
+        "C003",
+        "C004",
+        "T004"
+      ]
+    },
+    {
+      "id": "D004",
+      "category": "Device",
+      "name_en": "Skin imaging camera",
+      "name_sv": "Hudanalyskamera",
+      "aliases": [
+        "Skin scanner"
+      ],
+      "related_ids": [
+        "C003",
+        "T005"
+      ]
+    },
+    {
+      "id": "C003",
+      "category": "Concern",
+      "name_en": "Pigmentation",
+      "name_sv": "Pigmentfläckar",
+      "aliases": [
+        "Hyperpigmentering"
+      ],
+      "related_ids": [
+        "T004",
+        "T005",
+        "T006",
+        "P004",
+        "P005",
+        "P006",
+        "D003",
+        "D004"
+      ]
+    },
+    {
+      "id": "C004",
+      "category": "Concern",
+      "name_en": "Uneven Tone",
+      "name_sv": "Ojämn hudton",
+      "aliases": [
+        "Uneven skin tone"
+      ],
+      "related_ids": [
+        "T004",
+        "T006",
+        "P005",
+        "D003"
+      ]
+    },
+    {
+      "id": "T007",
+      "category": "Treatment",
+      "name_en": "IPL",
+      "name_sv": "Intensivt pulserat ljus",
+      "aliases": [
+        "Intense pulsed light"
+      ],
+      "related_ids": [
+        "C005",
+        "C006",
+        "D005"
+      ]
+    },
+    {
+      "id": "T008",
+      "category": "Treatment",
+      "name_en": "Photofacial",
+      "name_sv": "Ljusansiktsbehandling",
+      "aliases": [
+        "Photo facial"
+      ],
+      "related_ids": [
+        "C005",
+        "D006"
+      ]
+    },
+    {
+      "id": "T009",
+      "category": "Treatment",
+      "name_en": "Light consultation",
+      "name_sv": "Ljuskonsultation",
+      "aliases": [
+        "Light assessment"
+      ],
+      "related_ids": [
+        "C005",
+        "C006"
+      ]
+    },
+    {
+      "id": "P007",
+      "category": "Product",
+      "name_en": "Daily sunscreen",
+      "name_sv": "Dagligt solskydd",
+      "aliases": [
+        "Sun lotion"
+      ],
+      "related_ids": [
+        "C005"
+      ]
+    },
+    {
+      "id": "P008",
+      "category": "Product",
+      "name_en": "Tinted sunscreen",
+      "name_sv": "Färgat solskydd",
+      "aliases": [
+        "Tinted SPF"
+      ],
+      "related_ids": [
+        "C005",
+        "C006"
+      ]
+    },
+    {
+      "id": "P009",
+      "category": "Product",
+      "name_en": "Soothing lotion",
+      "name_sv": "Lugnande lotion",
+      "aliases": [
+        "Comfort lotion"
+      ],
+      "related_ids": [
+        "C005"
+      ]
+    },
+    {
+      "id": "D005",
+      "category": "Device",
+      "name_en": "Lumecca",
+      "name_sv": "Lumecca",
+      "aliases": [
+        "Lumecca IPL",
+        "IPL"
+      ],
+      "related_ids": [
+        "C005",
+        "C006",
+        "T007"
+      ]
+    },
+    {
+      "id": "D006",
+      "category": "Device",
+      "name_en": "IPL handpiece",
+      "name_sv": "IPL-handstycke",
+      "aliases": [
+        "Pulsed light handpiece"
+      ],
+      "related_ids": [
+        "C005",
+        "T008"
+      ]
+    },
+    {
+      "id": "C005",
+      "category": "Concern",
+      "name_en": "Sun Spots",
+      "name_sv": "Solfläckar",
+      "aliases": [
+        "Solar spots"
+      ],
+      "related_ids": [
+        "T007",
+        "T008",
+        "T009",
+        "P007",
+        "P008",
+        "P009",
+        "D005",
+        "D006"
+      ]
+    },
+    {
+      "id": "C006",
+      "category": "Concern",
+      "name_en": "Visible Redness",
+      "name_sv": "Synlig rodnad",
+      "aliases": [
+        "Redness"
+      ],
+      "related_ids": [
+        "T007",
+        "T009",
+        "P008",
+        "D005"
+      ]
+    },
+    {
+      "id": "T010",
+      "category": "Treatment",
+      "name_en": "Laser Hair Removal",
+      "name_sv": "Laserhårborttagning",
+      "aliases": [
+        "Hårborttagning"
+      ],
+      "related_ids": [
+        "C007",
+        "C008",
+        "D007"
+      ]
+    },
+    {
+      "id": "T011",
+      "category": "Treatment",
+      "name_en": "Hair reduction consultation",
+      "name_sv": "Hårreduktionskonsultation",
+      "aliases": [
+        "Hair assessment"
+      ],
+      "related_ids": [
+        "C007",
+        "D008"
+      ]
+    },
+    {
+      "id": "T012",
+      "category": "Treatment",
+      "name_en": "Cooling facial session",
+      "name_sv": "Kylande ansiktsbehandling",
+      "aliases": [
+        "Cool facial"
+      ],
+      "related_ids": [
+        "C007",
+        "C008"
+      ]
+    },
+    {
+      "id": "P010",
+      "category": "Product",
+      "name_en": "Fragrance-free gel",
+      "name_sv": "Parfymfri gel",
+      "aliases": [
+        "Unscented gel"
+      ],
+      "related_ids": [
+        "C007"
+      ]
+    },
+    {
+      "id": "P011",
+      "category": "Product",
+      "name_en": "Comfort balm",
+      "name_sv": "Lugnande balsam",
+      "aliases": [
+        "Comfort salve"
+      ],
+      "related_ids": [
+        "C007",
+        "C008"
+      ]
+    },
+    {
+      "id": "P012",
+      "category": "Product",
+      "name_en": "Body moisturizer",
+      "name_sv": "Kroppskräm",
+      "aliases": [
+        "Body lotion"
+      ],
+      "related_ids": [
+        "C007"
+      ]
+    },
+    {
+      "id": "D007",
+      "category": "Device",
+      "name_en": "Diode laser",
+      "name_sv": "Diodlaser",
+      "aliases": [
+        "Diode system"
+      ],
+      "related_ids": [
+        "C007",
+        "C008",
+        "T010"
+      ]
+    },
+    {
+      "id": "D008",
+      "category": "Device",
+      "name_en": "Alexandrite laser",
+      "name_sv": "Alexandritlaser",
+      "aliases": [
+        "Alexandrite system"
+      ],
+      "related_ids": [
+        "C007",
+        "T011"
+      ]
+    },
+    {
+      "id": "C007",
+      "category": "Concern",
+      "name_en": "Unwanted Hair",
+      "name_sv": "Oönskat hår",
+      "aliases": [
+        "Excess hair"
+      ],
+      "related_ids": [
+        "T010",
+        "T011",
+        "T012",
+        "P010",
+        "P011",
+        "P012",
+        "D007",
+        "D008"
+      ]
+    },
+    {
+      "id": "C008",
+      "category": "Concern",
+      "name_en": "Ingrown Hair",
+      "name_sv": "Inåtväxt hår",
+      "aliases": [
+        "Ingrown hairs"
+      ],
+      "related_ids": [
+        "T010",
+        "T012",
+        "P011",
+        "D007"
+      ]
+    },
+    {
+      "id": "T013",
+      "category": "Treatment",
+      "name_en": "HydraFacial",
+      "name_sv": "HydraFacial",
+      "aliases": [
+        "Hydra Facial"
+      ],
+      "related_ids": [
+        "C009",
+        "C010",
+        "D009"
+      ]
+    },
+    {
+      "id": "T014",
+      "category": "Treatment",
+      "name_en": "Hydration facial",
+      "name_sv": "Fuktbehandling",
+      "aliases": [
+        "Moisture facial"
+      ],
+      "related_ids": [
+        "C009",
+        "D010"
+      ]
+    },
+    {
+      "id": "T015",
+      "category": "Treatment",
+      "name_en": "Gentle cleansing facial",
+      "name_sv": "Skonsam rengöringsbehandling",
+      "aliases": [
+        "Gentle facial"
+      ],
+      "related_ids": [
+        "C009",
+        "C010"
+      ]
+    },
+    {
+      "id": "P013",
+      "category": "Product",
+      "name_en": "Hyaluronic Acid Serum",
+      "name_sv": "Hyaluronsyraserum",
+      "aliases": [
+        "Hyaluronsyra"
+      ],
+      "related_ids": [
+        "C009"
+      ]
+    },
+    {
+      "id": "P014",
+      "category": "Product",
+      "name_en": "Glycerin cream",
+      "name_sv": "Glycerinkräm",
+      "aliases": [
+        "Glycerol cream"
+      ],
+      "related_ids": [
+        "C009",
+        "C010"
+      ]
+    },
+    {
+      "id": "P015",
+      "category": "Product",
+      "name_en": "Moisture mist",
+      "name_sv": "Fuktspray",
+      "aliases": [
+        "Hydrating mist"
+      ],
+      "related_ids": [
+        "C009"
+      ]
+    },
+    {
+      "id": "D009",
+      "category": "Device",
+      "name_en": "Hydrodermabrasion device",
+      "name_sv": "Hydrodermabrasionsapparat",
+      "aliases": [
+        "Hydro facial device"
+      ],
+      "related_ids": [
+        "C009",
+        "C010",
+        "T013"
+      ]
+    },
+    {
+      "id": "D010",
+      "category": "Device",
+      "name_en": "Facial steamer",
+      "name_sv": "Ansiktsångare",
+      "aliases": [
+        "Steam machine"
+      ],
+      "related_ids": [
+        "C009",
+        "T014"
+      ]
+    },
+    {
+      "id": "C009",
+      "category": "Concern",
+      "name_en": "Dry Skin",
+      "name_sv": "Torr hud",
+      "aliases": [
+        "Dryness"
+      ],
+      "related_ids": [
+        "T013",
+        "T014",
+        "T015",
+        "P013",
+        "P014",
+        "P015",
+        "D009",
+        "D010"
+      ]
+    },
+    {
+      "id": "C010",
+      "category": "Concern",
+      "name_en": "Dehydrated Skin",
+      "name_sv": "Fuktfattig hud",
+      "aliases": [
+        "Dehydration"
+      ],
+      "related_ids": [
+        "T013",
+        "T015",
+        "P014",
+        "D009"
+      ]
+    },
+    {
+      "id": "T016",
+      "category": "Treatment",
+      "name_en": "RF Microneedling",
+      "name_sv": "RF-mikronålning",
+      "aliases": [
+        "Radiofrequency microneedling"
+      ],
+      "related_ids": [
+        "C011",
+        "C012",
+        "D011"
+      ]
+    },
+    {
+      "id": "T017",
+      "category": "Treatment",
+      "name_en": "Radiofrequency facial",
+      "name_sv": "Radiofrekvensbehandling",
+      "aliases": [
+        "RF facial"
+      ],
+      "related_ids": [
+        "C011",
+        "D012"
+      ]
+    },
+    {
+      "id": "T018",
+      "category": "Treatment",
+      "name_en": "Texture imaging session",
+      "name_sv": "Hudstrukturavbildning",
+      "aliases": [
+        "Texture imaging"
+      ],
+      "related_ids": [
+        "C011",
+        "C012"
+      ]
+    },
+    {
+      "id": "P016",
+      "category": "Product",
+      "name_en": "Peptide serum",
+      "name_sv": "Peptidserum",
+      "aliases": [
+        "Peptides"
+      ],
+      "related_ids": [
+        "C011"
+      ]
+    },
+    {
+      "id": "P017",
+      "category": "Product",
+      "name_en": "Firming cream",
+      "name_sv": "Uppstramande kräm",
+      "aliases": [
+        "Firm cream"
+      ],
+      "related_ids": [
+        "C011",
+        "C012"
+      ]
+    },
+    {
+      "id": "P018",
+      "category": "Product",
+      "name_en": "Moisturizing mask",
+      "name_sv": "Fuktmask",
+      "aliases": [
+        "Moisture mask"
+      ],
+      "related_ids": [
+        "C011"
+      ]
+    },
+    {
+      "id": "D011",
+      "category": "Device",
+      "name_en": "Morpheus8",
+      "name_sv": "Morpheus8",
+      "aliases": [
+        "Morpheus 8"
+      ],
+      "related_ids": [
+        "C011",
+        "C012",
+        "T016"
+      ]
+    },
+    {
+      "id": "D012",
+      "category": "Device",
+      "name_en": "RF applicator",
+      "name_sv": "RF-applikator",
+      "aliases": [
+        "Radiofrequency applicator"
+      ],
+      "related_ids": [
+        "C011",
+        "T017"
+      ]
+    },
+    {
+      "id": "C011",
+      "category": "Concern",
+      "name_en": "Skin Laxity",
+      "name_sv": "Slapp hud",
+      "aliases": [
+        "Laxity"
+      ],
+      "related_ids": [
+        "T016",
+        "T017",
+        "T018",
+        "P016",
+        "P017",
+        "P018",
+        "D011",
+        "D012"
+      ]
+    },
+    {
+      "id": "C012",
+      "category": "Concern",
+      "name_en": "Fine Lines",
+      "name_sv": "Fina linjer",
+      "aliases": [
+        "Expression lines"
+      ],
+      "related_ids": [
+        "T016",
+        "T018",
+        "P017",
+        "D011"
+      ]
+    },
+    {
+      "id": "T019",
+      "category": "Treatment",
+      "name_en": "LED Light Therapy",
+      "name_sv": "LED-ljusterapi",
+      "aliases": [
+        "LED therapy"
+      ],
+      "related_ids": [
+        "C013",
+        "C014",
+        "D013"
+      ]
+    },
+    {
+      "id": "T020",
+      "category": "Treatment",
+      "name_en": "Calming facial",
+      "name_sv": "Lugnande ansiktsbehandling",
+      "aliases": [
+        "Soothing facial"
+      ],
+      "related_ids": [
+        "C013",
+        "D014"
+      ]
+    },
+    {
+      "id": "T021",
+      "category": "Treatment",
+      "name_en": "Sensitivity consultation",
+      "name_sv": "Känslighetskonsultation",
+      "aliases": [
+        "Sensitivity assessment"
+      ],
+      "related_ids": [
+        "C013",
+        "C014"
+      ]
+    },
+    {
+      "id": "P019",
+      "category": "Product",
+      "name_en": "Ceramide cream",
+      "name_sv": "Ceramidkräm",
+      "aliases": [
+        "Ceramides"
+      ],
+      "related_ids": [
+        "C013"
+      ]
+    },
+    {
+      "id": "P020",
+      "category": "Product",
+      "name_en": "Oat cleanser",
+      "name_sv": "Havrerengöring",
+      "aliases": [
+        "Oat wash"
+      ],
+      "related_ids": [
+        "C013",
+        "C014"
+      ]
+    },
+    {
+      "id": "P021",
+      "category": "Product",
+      "name_en": "Fragrance-free moisturizer",
+      "name_sv": "Parfymfri fuktkräm",
+      "aliases": [
+        "Unscented moisturizer"
+      ],
+      "related_ids": [
+        "C013"
+      ]
+    },
+    {
+      "id": "D013",
+      "category": "Device",
+      "name_en": "Red LED mask",
+      "name_sv": "Röd LED-mask",
+      "aliases": [
+        "Red light mask"
+      ],
+      "related_ids": [
+        "C013",
+        "C014",
+        "T019"
+      ]
+    },
+    {
+      "id": "D014",
+      "category": "Device",
+      "name_en": "Blue LED mask",
+      "name_sv": "Blå LED-mask",
+      "aliases": [
+        "Blue light mask"
+      ],
+      "related_ids": [
+        "C013",
+        "T020"
+      ]
+    },
+    {
+      "id": "C013",
+      "category": "Concern",
+      "name_en": "Sensitive Skin",
+      "name_sv": "Känslig hud",
+      "aliases": [
+        "Sensitivity"
+      ],
+      "related_ids": [
+        "T019",
+        "T020",
+        "T021",
+        "P019",
+        "P020",
+        "P021",
+        "D013",
+        "D014"
+      ]
+    },
+    {
+      "id": "C014",
+      "category": "Concern",
+      "name_en": "Skin Discomfort",
+      "name_sv": "Hudobehag",
+      "aliases": [
+        "Discomfort"
+      ],
+      "related_ids": [
+        "T019",
+        "T021",
+        "P020",
+        "D013"
+      ]
+    },
+    {
+      "id": "T022",
+      "category": "Treatment",
+      "name_en": "Exfoliation facial",
+      "name_sv": "Exfolierande ansiktsbehandling",
+      "aliases": [
+        "Exfoliation"
+      ],
+      "related_ids": [
+        "C015",
+        "C016",
+        "D015"
+      ]
+    },
+    {
+      "id": "T023",
+      "category": "Treatment",
+      "name_en": "Enzyme facial",
+      "name_sv": "Enzymbehandling",
+      "aliases": [
+        "Enzyme peel"
+      ],
+      "related_ids": [
+        "C015",
+        "D016"
+      ]
+    },
+    {
+      "id": "T024",
+      "category": "Treatment",
+      "name_en": "Surface cleansing session",
+      "name_sv": "Ytrengöring",
+      "aliases": [
+        "Surface cleanse"
+      ],
+      "related_ids": [
+        "C015",
+        "C016"
+      ]
+    },
+    {
+      "id": "P022",
+      "category": "Product",
+      "name_en": "AHA toner",
+      "name_sv": "AHA-ansiktsvatten",
+      "aliases": [
+        "Alpha hydroxy toner"
+      ],
+      "related_ids": [
+        "C015"
+      ]
+    },
+    {
+      "id": "P023",
+      "category": "Product",
+      "name_en": "BHA toner",
+      "name_sv": "BHA-ansiktsvatten",
+      "aliases": [
+        "Beta hydroxy toner"
+      ],
+      "related_ids": [
+        "C015",
+        "C016"
+      ]
+    },
+    {
+      "id": "P024",
+      "category": "Product",
+      "name_en": "Enzyme mask",
+      "name_sv": "Enzymmask",
+      "aliases": [
+        "Enzyme pack"
+      ],
+      "related_ids": [
+        "C015"
+      ]
+    },
+    {
+      "id": "D015",
+      "category": "Device",
+      "name_en": "Microdermabrasion device",
+      "name_sv": "Mikrodermabrasionsapparat",
+      "aliases": [
+        "Microderm device"
+      ],
+      "related_ids": [
+        "C015",
+        "C016",
+        "T022"
+      ]
+    },
+    {
+      "id": "D016",
+      "category": "Device",
+      "name_en": "Ultrasonic spatula",
+      "name_sv": "Ultraljudsspatel",
+      "aliases": [
+        "Skin spatula"
+      ],
+      "related_ids": [
+        "C015",
+        "T023"
+      ]
+    },
+    {
+      "id": "C015",
+      "category": "Concern",
+      "name_en": "Dull Skin",
+      "name_sv": "Glänslös hud",
+      "aliases": [
+        "Dullness"
+      ],
+      "related_ids": [
+        "T022",
+        "T023",
+        "T024",
+        "P022",
+        "P023",
+        "P024",
+        "D015",
+        "D016"
+      ]
+    },
+    {
+      "id": "C016",
+      "category": "Concern",
+      "name_en": "Surface Buildup",
+      "name_sv": "Ytliga beläggningar",
+      "aliases": [
+        "Surface debris"
+      ],
+      "related_ids": [
+        "T022",
+        "T024",
+        "P023",
+        "D015"
+      ]
+    },
+    {
+      "id": "T025",
+      "category": "Treatment",
+      "name_en": "Pore cleansing facial",
+      "name_sv": "Porrengöring",
+      "aliases": [
+        "Pore facial"
+      ],
+      "related_ids": [
+        "C017",
+        "C018",
+        "D017"
+      ]
+    },
+    {
+      "id": "T026",
+      "category": "Treatment",
+      "name_en": "Skin balance consultation",
+      "name_sv": "Hudbalanskonsultation",
+      "aliases": [
+        "Balance assessment"
+      ],
+      "related_ids": [
+        "C017",
+        "D018"
+      ]
+    },
+    {
+      "id": "T027",
+      "category": "Treatment",
+      "name_en": "Gentle extraction session",
+      "name_sv": "Skonsam extraktion",
+      "aliases": [
+        "Extraction facial"
+      ],
+      "related_ids": [
+        "C017",
+        "C018"
+      ]
+    },
+    {
+      "id": "P025",
+      "category": "Product",
+      "name_en": "Foaming cleanser",
+      "name_sv": "Skummande rengöring",
+      "aliases": [
+        "Foam wash"
+      ],
+      "related_ids": [
+        "C017"
+      ]
+    },
+    {
+      "id": "P026",
+      "category": "Product",
+      "name_en": "Clay mask",
+      "name_sv": "Lermask",
+      "aliases": [
+        "Clay pack"
+      ],
+      "related_ids": [
+        "C017",
+        "C018"
+      ]
+    },
+    {
+      "id": "P027",
+      "category": "Product",
+      "name_en": "Oil-free moisturizer",
+      "name_sv": "Oljefri fuktkräm",
+      "aliases": [
+        "Oil free cream"
+      ],
+      "related_ids": [
+        "C017"
+      ]
+    },
+    {
+      "id": "D017",
+      "category": "Device",
+      "name_en": "Comedone extractor",
+      "name_sv": "Komedonextraktor",
+      "aliases": [
+        "Extraction tool"
+      ],
+      "related_ids": [
+        "C017",
+        "C018",
+        "T025"
+      ]
+    },
+    {
+      "id": "D018",
+      "category": "Device",
+      "name_en": "Sebum meter",
+      "name_sv": "Talgmätare",
+      "aliases": [
+        "Sebumeter"
+      ],
+      "related_ids": [
+        "C017",
+        "T026"
+      ]
+    },
+    {
+      "id": "C017",
+      "category": "Concern",
+      "name_en": "Oily Skin",
+      "name_sv": "Fet hud",
+      "aliases": [
+        "Oiliness"
+      ],
+      "related_ids": [
+        "T025",
+        "T026",
+        "T027",
+        "P025",
+        "P026",
+        "P027",
+        "D017",
+        "D018"
+      ]
+    },
+    {
+      "id": "C018",
+      "category": "Concern",
+      "name_en": "Visible Pores",
+      "name_sv": "Synliga porer",
+      "aliases": [
+        "Enlarged pores"
+      ],
+      "related_ids": [
+        "T025",
+        "T027",
+        "P026",
+        "D017"
+      ]
+    },
+    {
+      "id": "T028",
+      "category": "Treatment",
+      "name_en": "Retinoid consultation",
+      "name_sv": "Retinoidkonsultation",
+      "aliases": [
+        "Retinoid assessment"
+      ],
+      "related_ids": [
+        "C019",
+        "C020",
+        "D019"
+      ]
+    },
+    {
+      "id": "T029",
+      "category": "Treatment",
+      "name_en": "Evening routine review",
+      "name_sv": "Kvällsrutinsgenomgång",
+      "aliases": [
+        "Night routine review"
+      ],
+      "related_ids": [
+        "C019",
+        "D020"
+      ]
+    },
+    {
+      "id": "T030",
+      "category": "Treatment",
+      "name_en": "Skin routine consultation",
+      "name_sv": "Hudvårdskonsultation",
+      "aliases": [
+        "Routine review"
+      ],
+      "related_ids": [
+        "C019",
+        "C020"
+      ]
+    },
+    {
+      "id": "P028",
+      "category": "Product",
+      "name_en": "Retinol Serum",
+      "name_sv": "Retinolserum",
+      "aliases": [
+        "Retinol"
+      ],
+      "related_ids": [
+        "C019"
+      ]
+    },
+    {
+      "id": "P029",
+      "category": "Product",
+      "name_en": "Retinal cream",
+      "name_sv": "Retinalkräm",
+      "aliases": [
+        "Retinal"
+      ],
+      "related_ids": [
+        "C019",
+        "C020"
+      ]
+    },
+    {
+      "id": "P030",
+      "category": "Product",
+      "name_en": "Night moisturizer",
+      "name_sv": "Nattkräm",
+      "aliases": [
+        "Night cream"
+      ],
+      "related_ids": [
+        "C019"
+      ]
+    },
+    {
+      "id": "D019",
+      "category": "Device",
+      "name_en": "Magnifying lamp",
+      "name_sv": "Förstoringslampa",
+      "aliases": [
+        "Magnifier"
+      ],
+      "related_ids": [
+        "C019",
+        "C020",
+        "T028"
+      ]
+    },
+    {
+      "id": "D020",
+      "category": "Device",
+      "name_en": "Skin moisture meter",
+      "name_sv": "Hudfuktmätare",
+      "aliases": [
+        "Moisture meter"
+      ],
+      "related_ids": [
+        "C019",
+        "T029"
+      ]
+    },
+    {
+      "id": "C019",
+      "category": "Concern",
+      "name_en": "Wrinkles",
+      "name_sv": "Rynkor",
+      "aliases": [
+        "Creases"
+      ],
+      "related_ids": [
+        "T028",
+        "T029",
+        "T030",
+        "P028",
+        "P029",
+        "P030",
+        "D019",
+        "D020"
+      ]
+    },
+    {
+      "id": "C020",
+      "category": "Concern",
+      "name_en": "Routine Confusion",
+      "name_sv": "Osäker hudvårdsrutin",
+      "aliases": [
+        "Routine uncertainty"
+      ],
+      "related_ids": [
+        "T028",
+        "T030",
+        "P029",
+        "D019"
+      ]
+    },
+    {
+      "id": "T031",
+      "category": "Treatment",
+      "name_en": "Body contour consultation",
+      "name_sv": "Kroppskonturkonsultation",
+      "aliases": [
+        "Contour assessment"
+      ],
+      "related_ids": [
+        "C021",
+        "C022",
+        "D021"
+      ]
+    },
+    {
+      "id": "T032",
+      "category": "Treatment",
+      "name_en": "Vacuum massage",
+      "name_sv": "Vakuummassage",
+      "aliases": [
+        "Suction massage"
+      ],
+      "related_ids": [
+        "C021",
+        "D022"
+      ]
+    },
+    {
+      "id": "T033",
+      "category": "Treatment",
+      "name_en": "Body massage session",
+      "name_sv": "Kroppsmassage",
+      "aliases": [
+        "Massage session"
+      ],
+      "related_ids": [
+        "C021",
+        "C022"
+      ]
+    },
+    {
+      "id": "P031",
+      "category": "Product",
+      "name_en": "Body oil",
+      "name_sv": "Kroppsolja",
+      "aliases": [
+        "Massage oil"
+      ],
+      "related_ids": [
+        "C021"
+      ]
+    },
+    {
+      "id": "P032",
+      "category": "Product",
+      "name_en": "Body gel",
+      "name_sv": "Kroppsgel",
+      "aliases": [
+        "Body care gel"
+      ],
+      "related_ids": [
+        "C021",
+        "C022"
+      ]
+    },
+    {
+      "id": "P033",
+      "category": "Product",
+      "name_en": "Body serum",
+      "name_sv": "Kroppsserum",
+      "aliases": [
+        "Body care serum"
+      ],
+      "related_ids": [
+        "C021"
+      ]
+    },
+    {
+      "id": "D021",
+      "category": "Device",
+      "name_en": "Vacuum massage device",
+      "name_sv": "Vakuummassageapparat",
+      "aliases": [
+        "Vacuum unit"
+      ],
+      "related_ids": [
+        "C021",
+        "C022",
+        "T031"
+      ]
+    },
+    {
+      "id": "D022",
+      "category": "Device",
+      "name_en": "Body ultrasound device",
+      "name_sv": "Kroppsultraljud",
+      "aliases": [
+        "Ultrasound unit"
+      ],
+      "related_ids": [
+        "C021",
+        "T032"
+      ]
+    },
+    {
+      "id": "C021",
+      "category": "Concern",
+      "name_en": "Body Texture",
+      "name_sv": "Kroppens hudstruktur",
+      "aliases": [
+        "Body surface texture"
+      ],
+      "related_ids": [
+        "T031",
+        "T032",
+        "T033",
+        "P031",
+        "P032",
+        "P033",
+        "D021",
+        "D022"
+      ]
+    },
+    {
+      "id": "C022",
+      "category": "Concern",
+      "name_en": "Body Contour Concern",
+      "name_sv": "Kroppskontur",
+      "aliases": [
+        "Contour concern"
+      ],
+      "related_ids": [
+        "T031",
+        "T033",
+        "P032",
+        "D021"
+      ]
+    },
+    {
+      "id": "T034",
+      "category": "Treatment",
+      "name_en": "Scalp consultation",
+      "name_sv": "Hårbottenkonsultation",
+      "aliases": [
+        "Scalp assessment"
+      ],
+      "related_ids": [
+        "C023",
+        "C024",
+        "D023"
+      ]
+    },
+    {
+      "id": "T035",
+      "category": "Treatment",
+      "name_en": "Scalp cleansing session",
+      "name_sv": "Hårbottenrengöring",
+      "aliases": [
+        "Scalp cleanse"
+      ],
+      "related_ids": [
+        "C023",
+        "D024"
+      ]
+    },
+    {
+      "id": "T036",
+      "category": "Treatment",
+      "name_en": "Scalp massage",
+      "name_sv": "Hårbottenmassage",
+      "aliases": [
+        "Head massage"
+      ],
+      "related_ids": [
+        "C023",
+        "C024"
+      ]
+    },
+    {
+      "id": "P034",
+      "category": "Product",
+      "name_en": "Scalp serum",
+      "name_sv": "Hårbottenserum",
+      "aliases": [
+        "Scalp treatment serum"
+      ],
+      "related_ids": [
+        "C023"
+      ]
+    },
+    {
+      "id": "P035",
+      "category": "Product",
+      "name_en": "Mild shampoo",
+      "name_sv": "Milt schampo",
+      "aliases": [
+        "Gentle shampoo"
+      ],
+      "related_ids": [
+        "C023",
+        "C024"
+      ]
+    },
+    {
+      "id": "P036",
+      "category": "Product",
+      "name_en": "Scalp lotion",
+      "name_sv": "Hårbottenlotion",
+      "aliases": [
+        "Scalp moisturizer"
+      ],
+      "related_ids": [
+        "C023"
+      ]
+    },
+    {
+      "id": "D023",
+      "category": "Device",
+      "name_en": "Scalp camera",
+      "name_sv": "Hårbottenkamera",
+      "aliases": [
+        "Trichoscope"
+      ],
+      "related_ids": [
+        "C023",
+        "C024",
+        "T034"
+      ]
+    },
+    {
+      "id": "D024",
+      "category": "Device",
+      "name_en": "Scalp massage tool",
+      "name_sv": "Hårbottenmassageverktyg",
+      "aliases": [
+        "Scalp massager"
+      ],
+      "related_ids": [
+        "C023",
+        "T035"
+      ]
+    },
+    {
+      "id": "C023",
+      "category": "Concern",
+      "name_en": "Dry Scalp",
+      "name_sv": "Torr hårbotten",
+      "aliases": [
+        "Scalp dryness"
+      ],
+      "related_ids": [
+        "T034",
+        "T035",
+        "T036",
+        "P034",
+        "P035",
+        "P036",
+        "D023",
+        "D024"
+      ]
+    },
+    {
+      "id": "C024",
+      "category": "Concern",
+      "name_en": "Flaky Scalp",
+      "name_sv": "Fjällande hårbotten",
+      "aliases": [
+        "Scalp flakes"
+      ],
+      "related_ids": [
+        "T034",
+        "T036",
+        "P035",
+        "D023"
+      ]
+    },
+    {
+      "id": "T037",
+      "category": "Treatment",
+      "name_en": "Hand care facial",
+      "name_sv": "Handvårdsbehandling",
+      "aliases": [
+        "Hand facial"
+      ],
+      "related_ids": [
+        "C025",
+        "C026",
+        "D025"
+      ]
+    },
+    {
+      "id": "T038",
+      "category": "Treatment",
+      "name_en": "Hand exfoliation",
+      "name_sv": "Handexfoliering",
+      "aliases": [
+        "Hand scrub session"
+      ],
+      "related_ids": [
+        "C025",
+        "D026"
+      ]
+    },
+    {
+      "id": "T039",
+      "category": "Treatment",
+      "name_en": "Hand care consultation",
+      "name_sv": "Handvårdskonsultation",
+      "aliases": [
+        "Hand assessment"
+      ],
+      "related_ids": [
+        "C025",
+        "C026"
+      ]
+    },
+    {
+      "id": "P037",
+      "category": "Product",
+      "name_en": "Hand cream",
+      "name_sv": "Handkräm",
+      "aliases": [
+        "Hand moisturizer"
+      ],
+      "related_ids": [
+        "C025"
+      ]
+    },
+    {
+      "id": "P038",
+      "category": "Product",
+      "name_en": "Cuticle oil",
+      "name_sv": "Nagelbandsolja",
+      "aliases": [
+        "Nail oil"
+      ],
+      "related_ids": [
+        "C025",
+        "C026"
+      ]
+    },
+    {
+      "id": "P039",
+      "category": "Product",
+      "name_en": "Hand mask",
+      "name_sv": "Handmask",
+      "aliases": [
+        "Hand pack"
+      ],
+      "related_ids": [
+        "C025"
+      ]
+    },
+    {
+      "id": "D025",
+      "category": "Device",
+      "name_en": "Paraffin warmer",
+      "name_sv": "Paraffinvärmare",
+      "aliases": [
+        "Wax warmer"
+      ],
+      "related_ids": [
+        "C025",
+        "C026",
+        "T037"
+      ]
+    },
+    {
+      "id": "D026",
+      "category": "Device",
+      "name_en": "Hand imaging device",
+      "name_sv": "Handkamera",
+      "aliases": [
+        "Hand scanner"
+      ],
+      "related_ids": [
+        "C025",
+        "T038"
+      ]
+    },
+    {
+      "id": "C025",
+      "category": "Concern",
+      "name_en": "Dry Hands",
+      "name_sv": "Torra händer",
+      "aliases": [
+        "Hand dryness"
+      ],
+      "related_ids": [
+        "T037",
+        "T038",
+        "T039",
+        "P037",
+        "P038",
+        "P039",
+        "D025",
+        "D026"
+      ]
+    },
+    {
+      "id": "C026",
+      "category": "Concern",
+      "name_en": "Rough Hands",
+      "name_sv": "Sträva händer",
+      "aliases": [
+        "Rough hand skin"
+      ],
+      "related_ids": [
+        "T037",
+        "T039",
+        "P038",
+        "D025"
+      ]
+    },
+    {
+      "id": "T040",
+      "category": "Treatment",
+      "name_en": "Lip care session",
+      "name_sv": "Läppvårdsbehandling",
+      "aliases": [
+        "Lip facial"
+      ],
+      "related_ids": [
+        "C027",
+        "C028",
+        "D027"
+      ]
+    },
+    {
+      "id": "T041",
+      "category": "Treatment",
+      "name_en": "Lip care consultation",
+      "name_sv": "Läppkonsultation",
+      "aliases": [
+        "Lip assessment"
+      ],
+      "related_ids": [
+        "C027",
+        "D028"
+      ]
+    },
+    {
+      "id": "T042",
+      "category": "Treatment",
+      "name_en": "Lip hydration session",
+      "name_sv": "Läppfuktbehandling",
+      "aliases": [
+        "Lip moisture session"
+      ],
+      "related_ids": [
+        "C027",
+        "C028"
+      ]
+    },
+    {
+      "id": "P040",
+      "category": "Product",
+      "name_en": "Lip balm",
+      "name_sv": "Läppbalsam",
+      "aliases": [
+        "Lip salve"
+      ],
+      "related_ids": [
+        "C027"
+      ]
+    },
+    {
+      "id": "P041",
+      "category": "Product",
+      "name_en": "Lip mask",
+      "name_sv": "Läppmask",
+      "aliases": [
+        "Lip pack"
+      ],
+      "related_ids": [
+        "C027",
+        "C028"
+      ]
+    },
+    {
+      "id": "P042",
+      "category": "Product",
+      "name_en": "Lip sunscreen",
+      "name_sv": "Läppsolskydd",
+      "aliases": [
+        "Lip SPF"
+      ],
+      "related_ids": [
+        "C027"
+      ]
+    },
+    {
+      "id": "D027",
+      "category": "Device",
+      "name_en": "Lip imaging camera",
+      "name_sv": "Läppkamera",
+      "aliases": [
+        "Lip scanner"
+      ],
+      "related_ids": [
+        "C027",
+        "C028",
+        "T040"
+      ]
+    },
+    {
+      "id": "D028",
+      "category": "Device",
+      "name_en": "Cooling wand",
+      "name_sv": "Kylstav",
+      "aliases": [
+        "Cool wand"
+      ],
+      "related_ids": [
+        "C027",
+        "T041"
+      ]
+    },
+    {
+      "id": "C027",
+      "category": "Concern",
+      "name_en": "Dry Lips",
+      "name_sv": "Torra läppar",
+      "aliases": [
+        "Lip dryness"
+      ],
+      "related_ids": [
+        "T040",
+        "T041",
+        "T042",
+        "P040",
+        "P041",
+        "P042",
+        "D027",
+        "D028"
+      ]
+    },
+    {
+      "id": "C028",
+      "category": "Concern",
+      "name_en": "Chapped Lips",
+      "name_sv": "Spruckna läppar",
+      "aliases": [
+        "Lip cracking"
+      ],
+      "related_ids": [
+        "T040",
+        "T042",
+        "P041",
+        "D027"
+      ]
+    },
+    {
+      "id": "T043",
+      "category": "Treatment",
+      "name_en": "Eye area consultation",
+      "name_sv": "Ögonområdeskonsultation",
+      "aliases": [
+        "Eye assessment"
+      ],
+      "related_ids": [
+        "C029",
+        "C030",
+        "D029"
+      ]
+    },
+    {
+      "id": "T044",
+      "category": "Treatment",
+      "name_en": "Eye area facial",
+      "name_sv": "Ögonområdesbehandling",
+      "aliases": [
+        "Eye facial"
+      ],
+      "related_ids": [
+        "C029",
+        "D030"
+      ]
+    },
+    {
+      "id": "T045",
+      "category": "Treatment",
+      "name_en": "Eye cooling session",
+      "name_sv": "Ögonkylning",
+      "aliases": [
+        "Eye cooling"
+      ],
+      "related_ids": [
+        "C029",
+        "C030"
+      ]
+    },
+    {
+      "id": "P043",
+      "category": "Product",
+      "name_en": "Eye cream",
+      "name_sv": "Ögonkräm",
+      "aliases": [
+        "Eye moisturizer"
+      ],
+      "related_ids": [
+        "C029"
+      ]
+    },
+    {
+      "id": "P044",
+      "category": "Product",
+      "name_en": "Eye gel",
+      "name_sv": "Ögongel",
+      "aliases": [
+        "Eye care gel"
+      ],
+      "related_ids": [
+        "C029",
+        "C030"
+      ]
+    },
+    {
+      "id": "P045",
+      "category": "Product",
+      "name_en": "Eye patches",
+      "name_sv": "Ögonmasker",
+      "aliases": [
+        "Under eye patches"
+      ],
+      "related_ids": [
+        "C029"
+      ]
+    },
+    {
+      "id": "D029",
+      "category": "Device",
+      "name_en": "Eye imaging camera",
+      "name_sv": "Ögonkamera",
+      "aliases": [
+        "Eye scanner"
+      ],
+      "related_ids": [
+        "C029",
+        "C030",
+        "T043"
+      ]
+    },
+    {
+      "id": "D030",
+      "category": "Device",
+      "name_en": "Cooling eye mask",
+      "name_sv": "Kylande ögonmask",
+      "aliases": [
+        "Cool eye mask"
+      ],
+      "related_ids": [
+        "C029",
+        "T044"
+      ]
+    },
+    {
+      "id": "C029",
+      "category": "Concern",
+      "name_en": "Under-eye Darkness",
+      "name_sv": "Mörka ringar",
+      "aliases": [
+        "Dark circles"
+      ],
+      "related_ids": [
+        "T043",
+        "T044",
+        "T045",
+        "P043",
+        "P044",
+        "P045",
+        "D029",
+        "D030"
+      ]
+    },
+    {
+      "id": "C030",
+      "category": "Concern",
+      "name_en": "Eye Puffiness",
+      "name_sv": "Svullnad runt ögonen",
+      "aliases": [
+        "Puffy eyes"
+      ],
+      "related_ids": [
+        "T043",
+        "T045",
+        "P044",
+        "D029"
+      ]
+    },
+    {
+      "id": "T046",
+      "category": "Treatment",
+      "name_en": "Neck consultation",
+      "name_sv": "Halskonsultation",
+      "aliases": [
+        "Neck assessment"
+      ],
+      "related_ids": [
+        "C031",
+        "C032",
+        "D031"
+      ]
+    },
+    {
+      "id": "T047",
+      "category": "Treatment",
+      "name_en": "Neck facial",
+      "name_sv": "Halsbehandling",
+      "aliases": [
+        "Neck care session"
+      ],
+      "related_ids": [
+        "C031",
+        "D032"
+      ]
+    },
+    {
+      "id": "T048",
+      "category": "Treatment",
+      "name_en": "Neck massage",
+      "name_sv": "Halsmassage",
+      "aliases": [
+        "Neck massage session"
+      ],
+      "related_ids": [
+        "C031",
+        "C032"
+      ]
+    },
+    {
+      "id": "P046",
+      "category": "Product",
+      "name_en": "Neck cream",
+      "name_sv": "Halskräm",
+      "aliases": [
+        "Neck moisturizer"
+      ],
+      "related_ids": [
+        "C031"
+      ]
+    },
+    {
+      "id": "P047",
+      "category": "Product",
+      "name_en": "Neck serum",
+      "name_sv": "Halsserum",
+      "aliases": [
+        "Neck care serum"
+      ],
+      "related_ids": [
+        "C031",
+        "C032"
+      ]
+    },
+    {
+      "id": "P048",
+      "category": "Product",
+      "name_en": "Neck mask",
+      "name_sv": "Halsmask",
+      "aliases": [
+        "Neck pack"
+      ],
+      "related_ids": [
+        "C031"
+      ]
+    },
+    {
+      "id": "D031",
+      "category": "Device",
+      "name_en": "Neck imaging camera",
+      "name_sv": "Halskamera",
+      "aliases": [
+        "Neck scanner"
+      ],
+      "related_ids": [
+        "C031",
+        "C032",
+        "T046"
+      ]
+    },
+    {
+      "id": "D032",
+      "category": "Device",
+      "name_en": "Neck massage tool",
+      "name_sv": "Halsmassageverktyg",
+      "aliases": [
+        "Neck massager"
+      ],
+      "related_ids": [
+        "C031",
+        "T047"
+      ]
+    },
+    {
+      "id": "C031",
+      "category": "Concern",
+      "name_en": "Neck Lines",
+      "name_sv": "Halslinjer",
+      "aliases": [
+        "Neck creases"
+      ],
+      "related_ids": [
+        "T046",
+        "T047",
+        "T048",
+        "P046",
+        "P047",
+        "P048",
+        "D031",
+        "D032"
+      ]
+    },
+    {
+      "id": "C032",
+      "category": "Concern",
+      "name_en": "Dry Neck Skin",
+      "name_sv": "Torr halshud",
+      "aliases": [
+        "Neck dryness"
+      ],
+      "related_ids": [
+        "T046",
+        "T048",
+        "P047",
+        "D031"
+      ]
+    },
+    {
+      "id": "T049",
+      "category": "Treatment",
+      "name_en": "Sun care consultation",
+      "name_sv": "Solskyddskonsultation",
+      "aliases": [
+        "Sun care assessment"
+      ],
+      "related_ids": [
+        "C033",
+        "C034",
+        "D033"
+      ]
+    },
+    {
+      "id": "T050",
+      "category": "Treatment",
+      "name_en": "UV education session",
+      "name_sv": "UV-rådgivning",
+      "aliases": [
+        "UV education"
+      ],
+      "related_ids": [
+        "C033",
+        "D034"
+      ]
+    },
+    {
+      "id": "T051",
+      "category": "Treatment",
+      "name_en": "Skin protection review",
+      "name_sv": "Hudskyddsgenomgång",
+      "aliases": [
+        "Protection review"
+      ],
+      "related_ids": [
+        "C033",
+        "C034"
+      ]
+    },
+    {
+      "id": "P049",
+      "category": "Product",
+      "name_en": "SPF 50",
+      "name_sv": "Solskydd SPF 50",
+      "aliases": [
+        "SPF50"
+      ],
+      "related_ids": [
+        "C033"
+      ]
+    },
+    {
+      "id": "P050",
+      "category": "Product",
+      "name_en": "SPF 30",
+      "name_sv": "Solskydd SPF 30",
+      "aliases": [
+        "SPF30"
+      ],
+      "related_ids": [
+        "C033",
+        "C034"
+      ]
+    },
+    {
+      "id": "P051",
+      "category": "Product",
+      "name_en": "After-sun lotion",
+      "name_sv": "After sun-lotion",
+      "aliases": [
+        "After sun"
+      ],
+      "related_ids": [
+        "C033"
+      ]
+    },
+    {
+      "id": "D033",
+      "category": "Device",
+      "name_en": "UV camera",
+      "name_sv": "UV-kamera",
+      "aliases": [
+        "Ultraviolet camera"
+      ],
+      "related_ids": [
+        "C033",
+        "C034",
+        "T049"
+      ]
+    },
+    {
+      "id": "D034",
+      "category": "Device",
+      "name_en": "UV meter",
+      "name_sv": "UV-mätare",
+      "aliases": [
+        "Ultraviolet meter"
+      ],
+      "related_ids": [
+        "C033",
+        "T050"
+      ]
+    },
+    {
+      "id": "C033",
+      "category": "Concern",
+      "name_en": "Sun Exposure Concern",
+      "name_sv": "Solrelaterad oro",
+      "aliases": [
+        "UV concern"
+      ],
+      "related_ids": [
+        "T049",
+        "T050",
+        "T051",
+        "P049",
+        "P050",
+        "P051",
+        "D033",
+        "D034"
+      ]
+    },
+    {
+      "id": "C034",
+      "category": "Concern",
+      "name_en": "Sun Care Questions",
+      "name_sv": "Solskyddsfrågor",
+      "aliases": [
+        "Sunscreen questions"
+      ],
+      "related_ids": [
+        "T049",
+        "T051",
+        "P050",
+        "D033"
+      ]
+    },
+    {
+      "id": "T052",
+      "category": "Treatment",
+      "name_en": "Makeup removal session",
+      "name_sv": "Sminkborttagning",
+      "aliases": [
+        "Makeup cleanse"
+      ],
+      "related_ids": [
+        "C035",
+        "C036",
+        "D035"
+      ]
+    },
+    {
+      "id": "T053",
+      "category": "Treatment",
+      "name_en": "Makeup consultation",
+      "name_sv": "Sminkkonsultation",
+      "aliases": [
+        "Makeup assessment"
+      ],
+      "related_ids": [
+        "C035",
+        "D036"
+      ]
+    },
+    {
+      "id": "T054",
+      "category": "Treatment",
+      "name_en": "Double cleansing session",
+      "name_sv": "Dubbelrengöring",
+      "aliases": [
+        "Double cleanse"
+      ],
+      "related_ids": [
+        "C035",
+        "C036"
+      ]
+    },
+    {
+      "id": "P052",
+      "category": "Product",
+      "name_en": "Micellar water",
+      "name_sv": "Micellärvatten",
+      "aliases": [
+        "Micellar cleanser"
+      ],
+      "related_ids": [
+        "C035"
+      ]
+    },
+    {
+      "id": "P053",
+      "category": "Product",
+      "name_en": "Cleansing oil",
+      "name_sv": "Rengöringsolja",
+      "aliases": [
+        "Oil cleanser"
+      ],
+      "related_ids": [
+        "C035",
+        "C036"
+      ]
+    },
+    {
+      "id": "P054",
+      "category": "Product",
+      "name_en": "Cleansing balm",
+      "name_sv": "Rengöringsbalsam",
+      "aliases": [
+        "Balm cleanser"
+      ],
+      "related_ids": [
+        "C035"
+      ]
+    },
+    {
+      "id": "D035",
+      "category": "Device",
+      "name_en": "Cleansing brush",
+      "name_sv": "Rengöringsborste",
+      "aliases": [
+        "Face brush"
+      ],
+      "related_ids": [
+        "C035",
+        "C036",
+        "T052"
+      ]
+    },
+    {
+      "id": "D036",
+      "category": "Device",
+      "name_en": "Makeup mirror",
+      "name_sv": "Sminkspegel",
+      "aliases": [
+        "Cosmetic mirror"
+      ],
+      "related_ids": [
+        "C035",
+        "T053"
+      ]
+    },
+    {
+      "id": "C035",
+      "category": "Concern",
+      "name_en": "Makeup Residue",
+      "name_sv": "Sminkrester",
+      "aliases": [
+        "Makeup buildup"
+      ],
+      "related_ids": [
+        "T052",
+        "T053",
+        "T054",
+        "P052",
+        "P053",
+        "P054",
+        "D035",
+        "D036"
+      ]
+    },
+    {
+      "id": "C036",
+      "category": "Concern",
+      "name_en": "Cleansing Difficulty",
+      "name_sv": "Rengöringsproblem",
+      "aliases": [
+        "Cleansing concern"
+      ],
+      "related_ids": [
+        "T052",
+        "T054",
+        "P053",
+        "D035"
+      ]
+    },
+    {
+      "id": "T055",
+      "category": "Treatment",
+      "name_en": "Foot care session",
+      "name_sv": "Fotvårdsbehandling",
+      "aliases": [
+        "Foot facial"
+      ],
+      "related_ids": [
+        "C037",
+        "C038",
+        "D037"
+      ]
+    },
+    {
+      "id": "T056",
+      "category": "Treatment",
+      "name_en": "Foot exfoliation",
+      "name_sv": "Fotexfoliering",
+      "aliases": [
+        "Foot scrub"
+      ],
+      "related_ids": [
+        "C037",
+        "D038"
+      ]
+    },
+    {
+      "id": "T057",
+      "category": "Treatment",
+      "name_en": "Foot consultation",
+      "name_sv": "Fotkonsultation",
+      "aliases": [
+        "Foot assessment"
+      ],
+      "related_ids": [
+        "C037",
+        "C038"
+      ]
+    },
+    {
+      "id": "P055",
+      "category": "Product",
+      "name_en": "Foot cream",
+      "name_sv": "Fotkräm",
+      "aliases": [
+        "Foot moisturizer"
+      ],
+      "related_ids": [
+        "C037"
+      ]
+    },
+    {
+      "id": "P056",
+      "category": "Product",
+      "name_en": "Foot balm",
+      "name_sv": "Fotbalsam",
+      "aliases": [
+        "Heel balm"
+      ],
+      "related_ids": [
+        "C037",
+        "C038"
+      ]
+    },
+    {
+      "id": "P057",
+      "category": "Product",
+      "name_en": "Foot mask",
+      "name_sv": "Fotmask",
+      "aliases": [
+        "Foot pack"
+      ],
+      "related_ids": [
+        "C037"
+      ]
+    },
+    {
+      "id": "D037",
+      "category": "Device",
+      "name_en": "Foot file",
+      "name_sv": "Fotfil",
+      "aliases": [
+        "Heel file"
+      ],
+      "related_ids": [
+        "C037",
+        "C038",
+        "T055"
+      ]
+    },
+    {
+      "id": "D038",
+      "category": "Device",
+      "name_en": "Foot bath",
+      "name_sv": "Fotbad",
+      "aliases": [
+        "Foot spa"
+      ],
+      "related_ids": [
+        "C037",
+        "T056"
+      ]
+    },
+    {
+      "id": "C037",
+      "category": "Concern",
+      "name_en": "Dry Feet",
+      "name_sv": "Torra fötter",
+      "aliases": [
+        "Foot dryness"
+      ],
+      "related_ids": [
+        "T055",
+        "T056",
+        "T057",
+        "P055",
+        "P056",
+        "P057",
+        "D037",
+        "D038"
+      ]
+    },
+    {
+      "id": "C038",
+      "category": "Concern",
+      "name_en": "Rough Heels",
+      "name_sv": "Sträva hälar",
+      "aliases": [
+        "Heel roughness"
+      ],
+      "related_ids": [
+        "T055",
+        "T057",
+        "P056",
+        "D037"
+      ]
+    },
+    {
+      "id": "T058",
+      "category": "Treatment",
+      "name_en": "Skin photography session",
+      "name_sv": "Hudfotografering",
+      "aliases": [
+        "Skin photo session"
+      ],
+      "related_ids": [
+        "C039",
+        "C040",
+        "D039"
+      ]
+    },
+    {
+      "id": "T059",
+      "category": "Treatment",
+      "name_en": "Routine follow-up",
+      "name_sv": "Rutinsuppföljning",
+      "aliases": [
+        "Routine check"
+      ],
+      "related_ids": [
+        "C039",
+        "D040"
+      ]
+    },
+    {
+      "id": "T060",
+      "category": "Treatment",
+      "name_en": "Product review session",
+      "name_sv": "Produktgenomgång",
+      "aliases": [
+        "Product review"
+      ],
+      "related_ids": [
+        "C039",
+        "C040"
+      ]
+    },
+    {
+      "id": "P058",
+      "category": "Product",
+      "name_en": "Sample moisturizer",
+      "name_sv": "Fuktkrämsprov",
+      "aliases": [
+        "Moisturizer sample"
+      ],
+      "related_ids": [
+        "C039"
+      ]
+    },
+    {
+      "id": "P059",
+      "category": "Product",
+      "name_en": "Sample cleanser",
+      "name_sv": "Rengöringsprov",
+      "aliases": [
+        "Cleanser sample"
+      ],
+      "related_ids": [
+        "C039",
+        "C040"
+      ]
+    },
+    {
+      "id": "P060",
+      "category": "Product",
+      "name_en": "Sample serum",
+      "name_sv": "Serumprov",
+      "aliases": [
+        "Serum sample"
+      ],
+      "related_ids": [
+        "C039"
+      ]
+    },
+    {
+      "id": "D039",
+      "category": "Device",
+      "name_en": "Digital skin camera",
+      "name_sv": "Digital hudkamera",
+      "aliases": [
+        "Digital skin scanner"
+      ],
+      "related_ids": [
+        "C039",
+        "C040",
+        "T058"
+      ]
+    },
+    {
+      "id": "D040",
+      "category": "Device",
+      "name_en": "Color calibration card",
+      "name_sv": "Färgkalibreringskort",
+      "aliases": [
+        "Color card"
+      ],
+      "related_ids": [
+        "C039",
+        "T059"
+      ]
+    },
+    {
+      "id": "C039",
+      "category": "Concern",
+      "name_en": "Progress Tracking",
+      "name_sv": "Uppföljning",
+      "aliases": [
+        "Progress monitoring"
+      ],
+      "related_ids": [
+        "T058",
+        "T059",
+        "T060",
+        "P058",
+        "P059",
+        "P060",
+        "D039",
+        "D040"
+      ]
+    },
+    {
+      "id": "C040",
+      "category": "Concern",
+      "name_en": "Product Selection Questions",
+      "name_sv": "Produktvalsfrågor",
+      "aliases": [
+        "Product choice concern"
+      ],
+      "related_ids": [
+        "T058",
+        "T060",
+        "P059",
+        "D039"
+      ]
+    }
+  ]
+}
